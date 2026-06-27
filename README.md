@@ -1,12 +1,12 @@
 # SCT_DA_2
-# 🧹 Data Cleaning using Pandas
+#  Data Cleaning using Pandas
 
-## 📌 Project Overview
+##  Project Overview
 
 This project demonstrates a complete data cleaning workflow using **Python** and **Pandas** on the **Global Superstore Dataset**. The objective is to prepare raw data for analysis by handling missing values, checking duplicates, converting data types, and exporting a cleaned dataset.
 
 ---
-## 🎯 Objective
+##  Objective
 
 The aim of this project is to:
 
@@ -22,7 +22,7 @@ The aim of this project is to:
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python
 - Pandas
@@ -31,11 +31,11 @@ The aim of this project is to:
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 **Dataset:** Global Superstore Dataset
 
-## 📊 Results
+##  Results
 
 ✔ Successfully cleaned the dataset
 
@@ -49,7 +49,7 @@ The aim of this project is to:
 
 ---
 
-## 🚀 Skills Demonstrated
+##  Skills Demonstrated
 
 - Data Cleaning
 - Data Preprocessing
